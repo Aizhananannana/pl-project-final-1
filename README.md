@@ -57,3 +57,8 @@ The application follows a modular, functional design inside the `Main` class usi
 ## Screenshots
 
 
+<img width="2940" height="1864" alt="image" src="https://github.com/user-attachments/assets/0fb16f2f-706d-4545-82dd-944fedc3633d" />
+
+<img width="2940" height="1886" alt="image" src="https://github.com/user-attachments/assets/eccafa5d-6537-4999-a82b-c9860976eee8" />
+
+
