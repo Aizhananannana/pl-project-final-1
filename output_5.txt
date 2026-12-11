@@ -1,0 +1,11 @@
+=== PARSED TRANSACTIONS ===
+1. [UNKNOWN] | Amount: 350.0 KGS (INVALID) | Category: [Transport] | Note: Taxi [Warning: Missing type]
+2. [UNKNOWN] | Amount: 15.0 USD (INVALID) | Category: [General] | Note: Book [Warning: Missing type]
+3. [UNKNOWN] | Amount: 1200.0 KGS (INVALID) | Category: [Bills & Utilities] | Note: Internet [Warning: Missing type]
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   0.0 KGS
+Total Outcome:  0.0 KGS
+Net Balance:    0.0 KGS
+Skipped/Flagged Entries: 3
+Tip: No valid transactions found yet. Add more records to track your budget!

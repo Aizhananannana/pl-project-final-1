@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount: 50.0 USD (4350.0 KGS) | Category: [Food & Drinks] | Note: lunch
+2. [EXPENSE] | Amount: 50.0 USD (4350.0 KGS) | Category: [Food & Drinks] | Note: Lunch
+3. [EXPENSE] | Amount: 50.0 USD (4350.0 KGS) | Category: [Food & Drinks] | Note: lunch
+4. [INCOME] | Amount: 1000.0 EUR (95000.0 KGS) | Category: [Bonus] | Note: bonus
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   95000.0 KGS
+Total Outcome:  13050.0 KGS
+Net Balance:    81950.0 KGS
+Skipped/Flagged Entries: 0
+Tip: Great job! You saved 86.26% of your income. Keep it up!
