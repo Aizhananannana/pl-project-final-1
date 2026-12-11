@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 1000.0 USD (87000.0 KGS) | Category: [Work/Salary] | Note: Salary
+2. [EXPENSE] | Amount: 150.0 EUR (14250.0 KGS) | Category: [General] | Note: ticket
+3. [EXPENSE] | Amount: 5000.0 RUB (4750.0 KGS) | Category: [Bills & Utilities] | Note: rent
+4. [INCOME] | Amount: 12000.0 KGS (12000.0 KGS) | Category: [Work/Salary] | Note: Freelance
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   99000.0 KGS
+Total Outcome:  19000.0 KGS
+Net Balance:    80000.0 KGS
+Skipped/Flagged Entries: 0
+Tip: Great job! You saved 80.81% of your income. Keep it up!

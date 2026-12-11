@@ -1,0 +1,11 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 500.0 USD (43500.0 KGS) | Category: [Other Income] | Note: Uncategorized
+2. [EXPENSE] | Amount: 1200.0 KGS (1200.0 KGS) | Category: [General] | Note: Uncategorized
+3. [INCOME] | Amount: 50.0 EUR (4750.0 KGS) | Category: [Other Income] | Note: Uncategorized
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   48250.0 KGS
+Total Outcome:  1200.0 KGS
+Net Balance:    47050.0 KGS
+Skipped/Flagged Entries: 0
+Tip: Great job! You saved 97.51% of your income. Keep it up!

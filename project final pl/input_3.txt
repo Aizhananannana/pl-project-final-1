@@ -1,0 +1,4 @@
+Salary +1000$
+Bought ticket -150€
+Paid 5000₽ rent
+Freelance +12000 с.

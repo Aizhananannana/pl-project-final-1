@@ -1,0 +1,15 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 1500.0 USD (130500.0 KGS) | Category: [Work/Salary] | Note: salary TechCorp
+2. [EXPENSE] | Amount: 4.5 USD (391.5 KGS) | Category: [Food & Drinks] | Note: Coffee
+3. [EXPENSE] | Amount: 3500.0 KGS (3500.0 KGS) | Category: [Bills & Utilities] | Note: internet bill
+4. [INCOME] | Amount: 200.0 EUR (19000.0 KGS) | Category: [Bonus] | Note: Bonus
+5. [EXPENSE] | Amount: 2500.0 KGS (2500.0 KGS) | Category: [Food & Drinks] | Note: groceries
+6. [UNKNOWN] | Amount: 100.0 ??? (INVALID) | Category: [General] | Note: Transfer [Warning: Missing currency & type]
+7. [INCOME] | Amount: 8500.0 KGS (8500.0 KGS) | Category: [Work/Salary] | Note: Freelance payment
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   158000.0 KGS
+Total Outcome:  6391.5 KGS
+Net Balance:    151608.5 KGS
+Skipped/Flagged Entries: 1
+Tip: Great job! You saved 95.95% of your income. Keep it up!
